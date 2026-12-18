@@ -1,0 +1,12 @@
+{
+  "name": "tryz-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRYZ yapay zeka sohbet uygulamasi",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
